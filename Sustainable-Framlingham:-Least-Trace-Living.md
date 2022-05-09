@@ -4,7 +4,7 @@ The [Framlingham Strategic Plan](https://www.framlingham.com/uploads/framlingham
  * “_Ensure that the Neighbourhood Plan review includes new policies on the natural and human environment_"
  * “_Develop recycling and re- use initiatives and lobby for new larger and more diverse local facilities_”
  * “_Gain a better understanding of what is possible in our town_:
-    * _Plastic bag free town, promoting alternatives_.
+    * _Plastic bag free town, promoting alternatives_."
 
 ## What’s the problem?
 * We need to reduce the use of primary (raw material) resources as much as possible while also leaving as little environmental trace of our lifestyles as possible.
