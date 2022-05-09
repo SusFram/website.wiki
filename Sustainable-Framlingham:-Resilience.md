@@ -3,6 +3,8 @@ The Strategic Plan’s Protecting Our Environment theme includes no priorities d
 * “_Ensure that the Neighbourhood Plan review includes new policies on the natural and human environment_."
 
 ## What’s the problem?
+<a href="https://www.theccc.org.uk/wp-content/uploads/2021/07/8-risks.png"><img src= "https://www.theccc.org.uk/wp-content/uploads/2021/07/8-risks.png" align="right" width = "500"></a> Figure: UK adaption priorities (Source:  The Adaptation Committee’s Independent Assessment of UK Climate Risk (https://www.theccc.org.uk/publication/independent-assessment-of-uk-climate-risk/)
+
 Some degree of climate change is now inevitable and its effects are already being felt across the UK, including in Framlingham. 
 We need to improve our resilience to more intense rainfall events with related flooding and more intense wind and storms.
 We should also expect increased summer heat with more frequent heat waves and drought that will affect agricultural and garden productivity.
