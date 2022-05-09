@@ -1,4 +1,4 @@
-In July 2021 Framlingham Town Council declared a Climate Emergency, and the responsibility was included in the Planning committee, renaming it Planning & Environment. In addition, our [2021-2025 Strategic Plan](https://www.framlingham.com/uploads/framlingham-strategic-plan-2021-2025.pdf) includes PROTECTING OUR ENVIRONMENT (putting the environment at the heart of everything we do influencing and promoting the transition to zero carbon) as one of five key themes.
+In July 2021 Framlingham Town Council declared a Climate Emergency, and the responsibility was included in the Planning committee, renaming it Planning & Environment. In addition, our [2021-2025 Strategic Plan](https://www.framlingham.com/uploads/framlingham-strategic-plan-2021-2025.pdf) includes **PROTECTING OUR ENVIRONMENT** (_putting the environment at the heart of everything we do influencing and promoting the transition to zero carbon_) as one of five key themes.
 
 However, the Town Council recognises that it does not have the necessary resources or skills to tackle this issue alone.
 Sustainable Framlingham was formed as a Working Group to bring together individuals and local organisations who can help to identify and develop projects that address climate change and environmental issues within our community.
@@ -19,4 +19,4 @@ If you are interested to find out more, or would like to join this group, please
 This Working Group reports back to the Planning & Environment committee, and so the "Terms of Reference" it operates within are included in this committee's terms in the documents below:
 
  * Terms of Reference for [Working Groups](https://www.framlingham.com/uploads/working-groups-terms-of-reference-adopted-2022-01-06.pdf)
- * Terms of Reference for [Committees and Sub-Comittees](https://www.framlingham.com/uploads/terms-of-reference-committees-and-sub-commiittees-2020.pdf)
+ * Terms of Reference for [Committees and Sub-Committees](https://www.framlingham.com/uploads/terms-of-reference-committees-and-sub-commiittees-2020.pdf)
