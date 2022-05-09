@@ -48,15 +48,21 @@ The graph also shows that Framlingham’s natural environment and land-use is ca
 If we are to reduce our territorial parish emissions to net zero by 2050 then the graph above shows us what we need to consider:
 
  * Investing in energy efficiency to reduce the energy we need for our homes, business and public services;
+ * Switching our main energy source for homes, industrial and commercial use and land transport from fossil fuels to electricity;
+ * Making sure our electricity is from renewable sources until the UK grid is completely decarbonised;
+ * Encouraging land use which can increase our carbon capture to balance the emissions we will still be producing;
+ * If we have to: [Offset](https://www.offsetguide.org/understanding-carbon-offsets/what-is-a-carbon-offset/) any emissions we cannot reduce via [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited schemes.
+
+## What could the Town Council do?
+
  * [Review the Neighbourhood Plan](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) to
    * ensure that any new or re-developments in the parish: 
      * adopt the highest possible energy efficiency standards so that they do not add to our emissions;
      * ensure that local ‘trips’ can be by foot or (e)bike by default so that residents and employees are not locked in to car dependency
    * consider allocating land to community energy projects which produce income for the landowner and cheaper renewable energy for the parish;
- * Switching our main energy source for homes, industrial and commercial use and land transport from fossil fuels to electricity;
- * Making sure our electricity is from renewable sources until the UK grid is completely decarbonised;
- * Encouraging land use which can increase our carbon capture to balance the emissions we will still be producing;
- * Finally, [offset](https://www.offsetguide.org/understanding-carbon-offsets/what-is-a-carbon-offset/) any emissions we cannot reduce via [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited schemes.
+ * Install electric vehicle charging points in Council controlled street space
+ * Continuing support for and expanding low-emissions public transport options
+
 
 ## More information
 See:
