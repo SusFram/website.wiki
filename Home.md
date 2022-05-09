@@ -9,13 +9,9 @@ We are a group of volunteers acting together to research and explore ideas on in
 
 The Working Group has developed four themes which can be used to structure the Council’s response to the Climate Emergency:
 
-|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
-|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
-|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
-|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
-|
+|<img src = "https://github.com/SusFram/website/raw/main/images/1_emissions-pexels-photo-459728.jpeg" width = "200"  height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/2_biodiversity_framCastle.jpg" width = "200" height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/3_waste-pexels-photo-802221.jpeg" width = "200" height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/4_resilience.jpg" width = "200" height = "150">|
 |----|----|----|----|
-|Emissions reduction|Biodiversity enhancement|'Least trace living'|Resilience|
+|**Emissions reduction**|**Biodiversity enhancement**|**'Least trace living'**|**Resilience**|
 |Reducing our greenhouse gas emissions|Making space for nature to sustain life|Reducing waste and increasing re-use|Climate change adaption|
 
 If you are interested to find out more, or would like to join this group, please contact: dtc@framlingham.com
