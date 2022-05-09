@@ -41,6 +41,7 @@ If we look at it from a fuel source point of view:
  * Electricity (17%) – the National Grid forecasts that UK grid electricity will have zero emissions by [2035](https://www.nationalgrideso.com/news/eso-announces-revamped-ambitions-2023-2025). This means that 17% of our current emissions will ‘vanish’ in that time frame even if we take no other action at all. However, if we can also replace gas and liquid fuels with electricity, we will significantly reduce our emissions from housing, land transport and industrial/commercial activities.
  * Liquid fuels for land transport and agriculture (18%) – we would expect these emissions to decrease as we electrify an increasing proportion of our transport.
  * Mains gas, LPG and domestic oil (31%) – there are no easy decarbonisation options for mains gas, LPG and domestic oil other than switching to electricity (e.g. swapping gas/oil boilers for heat pumps, swapping gas hobs for electrical induction hobs etc). We would therefore expect these emissions to decrease as we electrify an increasing proportion of heating and industrial processes.
+
 The graph also shows that Framlingham’s natural environment and land-use is capturing (sequestering) 1,300 T of CO2e per year that for us. This is due to permanent grassland, hedgerows, woodlands and wetlands such as the Mere.
 
 ## What can we all do?
