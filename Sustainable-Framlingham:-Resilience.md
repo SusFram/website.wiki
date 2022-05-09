@@ -1,5 +1,3 @@
-# Sustainable Framlingham: Resilience
-
 The Strategic Plan’s Protecting Our Environment theme includes no priorities directly relevant to resilience although one is indirectly relevant:
  
 * “_Ensure that the Neighbourhood Plan review includes new policies on the natural and human environment_."
