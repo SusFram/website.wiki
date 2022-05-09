@@ -1,5 +1,3 @@
-# Sustainable Framlingham
-
 In July 2021 Framlingham Town Council declared a Climate Emergency, and the responsibility was included in the Planning committee, renaming it Planning & Environment. In addition, our [2021-2025 Strategic Plan](https://www.framlingham.com/uploads/framlingham-strategic-plan-2021-2025.pdf) includes PROTECTING OUR ENVIRONMENT (putting the environment at the heart of everything we do influencing and promoting the transition to zero carbon) as one of five key themes.
 
 However, the Town Council recognises that it does not have the necessary resources or skills to tackle this issue alone.
