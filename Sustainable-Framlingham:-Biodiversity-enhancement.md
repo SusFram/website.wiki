@@ -8,7 +8,7 @@ The [Framlingham Strategic Plan](https://www.framlingham.com/uploads/framlingham
 
 ## What’s the problem?
 
-Biodiversity in Britain has plummeted over the last 100 years. It has only recently stabilised due to increasingly wildlife-friendly farming and other land use practices.
+[Biodiversity in Britain](https://www.gov.uk/government/statistics/biodiversity-indicators-for-the-uk) has plummeted over the last 100 years. It has only recently stabilised due to increasingly wildlife-friendly farming and other land use practices.
 We need to:
 
  * increase Framlingham’s biodiversity to support the pollinators who are crucial to our gardens and crops; 
