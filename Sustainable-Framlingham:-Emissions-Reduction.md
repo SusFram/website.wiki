@@ -62,7 +62,7 @@ Here's more detail:
 |Reduce ‘supply chain’ emissions| Consider the emissions footprint of the [food](https://www.which.co.uk/news/article/cop26-how-to-eat-an-eco-friendly-winter-diet-a21Wu7Z98NAp) and other [things](https://www.which.co.uk/reviews/shopping-sustainably/article/guides) we buy; Avoid [retailers](https://www.which.co.uk/reviews/shopping-sustainably/article/what-are-supermarkets-doing-about-plastic-ahzAC2s22tXv) who have a poor emissions record |As left but applied to own operations and processes; Transition vehicle fleets to electric or low emissions |As left but applied to own operations and processes|
 |Capture/offset| If we can: plant trees; leave grass unmown; Use [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited offsetting schemes | Manage any green spaces, wetlands and woodland to maximise carbon [permanent](https://www.offsetguide.org/high-quality-offsets/permanence/) capture; Use [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited offsetting schemes | As left but applied to own operations and processes|
 
-## What could the Town Council do?
+## What else could the Town Council do?
 
 The Council can also set policies that can make it easier for the community to take the actions decribed above. This could include:
  * [Review the Neighbourhood Plan](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) to
