@@ -13,3 +13,10 @@ The Working Group has developed four themes which can be used to structure the C
 |[Reducing our greenhouse gas emissions](https://github.com/SusFram/website/wiki/Sustainable-Framlingham:-Emissions-Reduction)|[Making space for nature to sustain life](https://github.com/SusFram/website/wiki/Sustainable-Framlingham:-Biodiversity-enhancement)|[Reducing waste and increasing re-use](https://github.com/SusFram/website/wiki/Sustainable-Framlingham:-Least-Trace-Living)|[Climate change adaption](https://github.com/SusFram/website/wiki/Sustainable-Framlingham:-Resilience)|
 
 If you are interested to find out more, or would like to join this group, please contact: dtc@framlingham.com
+
+## Committee Terms of Reference
+
+This Working Group reports back to the Planning & Environment committee, and so the "Terms of Reference" it operates within are included in this committee's terms in the documents below:
+
+ * Terms of Reference for [Working Groups](https://www.framlingham.com/uploads/working-groups-terms-of-reference-adopted-2022-01-06.pdf)
+ * Terms of Reference for [Committees and Sub-Comittees](https://www.framlingham.com/uploads/terms-of-reference-committees-and-sub-commiittees-2020.pdf)
