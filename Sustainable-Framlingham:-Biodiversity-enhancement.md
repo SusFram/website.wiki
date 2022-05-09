@@ -29,9 +29,11 @@ Grass cutting takes place only twice per year, and the trees are inspected and p
 
 ### The Fens
 
+<a href="https://www.framlingham.com/uploads/fen-mowing-proposal-2.pdf"><img src="https://www.framlingham.com/images/27_622b2d755d0f3152226585/190x.png" align="right">
+
 Following a [survey of residents](https://www.framlingham.com/uploads/fens-residents-survey-2019.pdf) on their use of the Fen, and in consideration of the costs of mowing the meadow, Suffolk Wildlife Trust was asked for their [advice](https://www.framlingham.com/uploads/fens-swtrust-advice-2019.pdf) on a sustainable plan for managing the Fens with a view to increasing its biodiversity.
 
-<a href="https://www.framlingham.com/uploads/fen-mowing-proposal-2.pdf"><img src="https://www.framlingham.com/images/27_622b2d755d0f3152226585/190x.png" align="right"></a>Their [report](https://www.framlingham.com/uploads/fens-swtrust-advice-2019.pdf) was largely accepted, and the meadow is now mowed in accordance with the plan as shown to the right.
+</a>Their [report](https://www.framlingham.com/uploads/fens-swtrust-advice-2019.pdf) was largely accepted, and the meadow is now mowed in accordance with the plan as shown to the right.
 
 ## What else could the Town Council do?
 
