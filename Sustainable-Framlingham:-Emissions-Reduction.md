@@ -51,7 +51,7 @@ If we are to reduce our territorial parish emissions to net zero by 2050 then th
  * Switching our main energy source for homes, industrial and commercial use and land transport from fossil fuels to electricity;
  * Making sure our electricity is from renewable sources until the UK grid is completely decarbonised;
  * Encouraging land use which can increase our carbon capture to balance the emissions we will still be producing;
- * If we have to: [Offset](https://www.offsetguide.org/understanding-carbon-offsets/what-is-a-carbon-offset/) any emissions we cannot reduce via [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited schemes.
+ * If we have to: [offset](https://www.offsetguide.org/understanding-carbon-offsets/what-is-a-carbon-offset/) any emissions we cannot reduce via [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited schemes.
 
 ## What could the Town Council do?
 
