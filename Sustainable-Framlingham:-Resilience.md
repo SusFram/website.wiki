@@ -22,7 +22,7 @@ Local business and other organisations can…
 
 ## What could the Town Council do?
 * Encourage the use of native tree planting to provide natural summer cooling and shade throughout the town.
-* Review the Neighbourhood Plan so that it requires new buildings and renovations to be designed to reduce immediate rainwater run-off and to prevent summer over-heating especially for vulnerable residents.
+* [Review the Neighbourhood Plan](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) so that it requires new buildings and renovations to be designed to reduce immediate rainwater run-off and to prevent summer over-heating especially for vulnerable residents.
 * Work to prevent unsustainable development on local flood plains.
 * Encourage land-use practices which store rainfall to prevent soil run-off and flood as well as preserving resources for dry periods.
 * Encourage local supply of food and other essentials to reduce the risk of supply chain disruption.
