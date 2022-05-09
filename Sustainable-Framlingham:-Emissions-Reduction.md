@@ -29,11 +29,11 @@ Graph: Estimated emissions from the parish of Framlingham in 2017/18 (Source: Me
 
 The main sources of emissions in the parish are:
 
- * Housing (36%) - especially gas & electricity for heating and hot water. Emissions are likely to have increased since 2017/18 due to housing growth.
- * Road transport (16%) - emissions are likely to have increased since 2017/18 due to housing growth although COVID19 will have had a reducing effect in 2020 and 2021.
- * Industrial and commercial gas & electricity use (15%) – we do not know if these emissions have increased since 2017/18.
- * Livestock, crop related emissions and agricultural fuel (12%) – we do not know if these emissions have increased since 2017/18.
- * Flights (12%) – emissions are likely to have increased since 2017/18 due to population growth although COVID19 will have had a reducing effect in 2020 and 2021.
+ * **Housing (36%)** - especially gas & electricity for heating and hot water. Emissions are likely to have increased since 2017/18 due to housing growth.
+ * **Road transport (16%)** - emissions are likely to have increased since 2017/18 due to housing growth although COVID19 will have had a reducing effect in 2020 and 2021.
+ * **Industrial and commercial gas & electricity use (15%)** – we do not know if these emissions have increased since 2017/18.
+ * **Livestock, crop related emissions and agricultural fuel (12%)** – we do not know if these emissions have increased since 2017/18.
+ * **Flights (12%)** – emissions are likely to have increased since 2017/18 due to population growth although COVID19 will have had a reducing effect in 2020 and 2021.
 
 If we look at it in terms of fuel sources:
 
