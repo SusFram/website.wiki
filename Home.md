@@ -1,0 +1,21 @@
+# Sustainable Framlingham
+
+In July 2021 Framlingham Town Council declared a Climate Emergency, and the responsibility was included in the Planning committee, renaming it Planning & Environment. In addition, our 2021-2025 Strategic Plan includes PROTECTING OUR ENVIRONMENT (putting the environment at the heart of everything we do influencing and promoting the transition to zero carbon) as one of five key themes.
+
+However, the Town Council recognises that it does not have the necessary resources or skills to tackle this issue alone.
+Sustainable Framlingham was formed as a Working Group to bring together individuals and local organisations who can help to identify and develop projects that address climate change and environmental issues within our community.
+
+We are a group of volunteers acting together to research and explore ideas on increasing Framlingham’s sustainability in a variety of ways, from energy efficiency, green transport and renewable energy initiatives to reducing single use plastics, expanding recycling facilities and enhancing plant and wildlife habitats.
+
+The Working Group has developed four themes which can be used to structure the Council’s response to the Climate Emergency:
+
+|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
+|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
+|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
+|<img src = "https://user-images.githubusercontent.com/5839788/167371140-c4ac22a8-0745-4302-8538-a19777161fd1.jpeg" width = "200">
+|
+|----|----|----|----|
+|Emissions reduction|Biodiversity enhancement|'Least trace living'|Resilience|
+|Reducing our greenhouse gas emissions|Making space for nature to sustain life|Reducing waste and increasing re-use|Climate change adaption|
+
+If you are interested to find out more, or would like to join this group, please contact: dtc@framlingham.com
