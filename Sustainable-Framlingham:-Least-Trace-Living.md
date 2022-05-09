@@ -1,10 +1,10 @@
 The [Framlingham Strategic Plan](https://www.framlingham.com/uploads/framlingham-strategic-plan-2021-2025.pdf)’s _Protecting Our Environment_ theme includes several priorities relevant to least trace living:
 
- * “Develop & implement an Environment Protection Plan.”
- * “Ensure that the Neighbourhood Plan review includes new policies on the natural and human environment."
- * “Develop recycling and re- use initiatives and lobby for new larger and more diverse local facilities.”
- * “Gain a better understanding of what is possible in our town:
-    * Plastic bag free town, promoting alternatives.
+ * “_Develop & implement an Environment Protection Plan_”
+ * “_Ensure that the Neighbourhood Plan review includes new policies on the natural and human environment_"
+ * “_Develop recycling and re- use initiatives and lobby for new larger and more diverse local facilities_”
+ * “_Gain a better understanding of what is possible in our town_:
+    * _Plastic bag free town, promoting alternatives_.
 
 ## What’s the problem?
 * We need to reduce the use of primary (raw material) resources as much as possible while also leaving as little environmental trace of our lifestyles as possible.
