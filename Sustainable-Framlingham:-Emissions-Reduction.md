@@ -35,7 +35,7 @@ The main sources of emissions in the parish are:
  * Livestock, crop related emissions and agricultural fuel (12%) – we do not know if these emissions have increased since 2017/18.
  * Flights (12%) – emissions are likely to have increased since 2017/18 due to population growth although COVID19 will have had a reducing effect in 2020 and 2021.
 
-If we look at it from a fuel source point of view:
+If we look at it in terms of fuel sources:
 
  * Liquid fuels for air transport (12%) – there are currently no proven commercialised decarbonisation options for the air industry. Flying will continue to produce greenhouse gases until non-emitting fuels are available. The air industry’s current strategy is to rely on [emissions offsets](https://www.carbonbrief.org/corsia-un-plan-to-offset-growth-in-aviation-emissions-after-2020) until this occurs.
  * Electricity (17%) – the National Grid forecasts that UK grid electricity will have zero emissions by [2035](https://www.nationalgrideso.com/news/eso-announces-revamped-ambitions-2023-2025). This means that 17% of our current emissions will ‘vanish’ in that time frame even if we take no other action at all. However, if we can also replace gas and liquid fuels with electricity, we will significantly reduce our emissions from housing, land transport and industrial/commercial activities.
