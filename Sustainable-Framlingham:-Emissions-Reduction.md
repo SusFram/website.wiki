@@ -77,6 +77,6 @@ The Council can also set policies that can make it easier for the community to t
 ## More information
 See:
 
- * A longer Working Group discussion paper which was submitted to the Town Council in May 2022. This includes much more detail on the actions we can all take
- * A presentation by Ben Anderson on behalf of the Working Group to the Annual Parish Meeting on April 27th 2022
+ * A longer Working Group discussion paper which was submitted to the Town Council in May 2022. This includes much more detail on the actions we can all take;
+ * A [presentation](https://www.dropbox.com/s/7nn0tjr537qcfl7/2022-04-27-AnnualParishMeeting-BA-netzero-fram_v1.1.pdf?dl=0) on **What net zero means for Framlingham** by Ben Anderson on behalf of the Working Group to the Annual Parish Meeting on April 27th 2022
 
