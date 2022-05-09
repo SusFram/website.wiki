@@ -48,7 +48,7 @@ The graph also shows that Framlingham’s natural environment and land-use is ca
 If we are to reduce our territorial parish emissions to net zero by 2050 then the graph above shows us what we need to consider:
 
  * Investing in energy efficiency to reduce the energy we need for our homes, business and public services;
- * Review the Neighbourhood Plan to
+ * [Review the Neighbourhood Plan](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) to
    * ensure that any new or re-developments in the parish: 
      * adopt the highest possible energy efficiency standards so that they do not add to our emissions;
      * ensure that local ‘trips’ can be by foot or (e)bike by default so that residents and employees are not locked in to car dependency
