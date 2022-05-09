@@ -53,8 +53,18 @@ If we are to reduce our territorial parish emissions to net zero by 2050 then th
  * Encouraging land use which can increase our carbon capture to balance the emissions we will still be producing;
  * If we have to: [offset](https://www.offsetguide.org/understanding-carbon-offsets/what-is-a-carbon-offset/) any emissions we cannot reduce via [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited schemes.
 
+Here's more detail:
+
+||Households|Businesses, schools and other organisations|Town Council|
+|---|---|---|---|
+|Reduce energy use | [Turn down central heating](https://energysavingtrust.org.uk/take-control-your-heating-home/) to 18C; Make sure [combi boiler settings](https://www.theheatinghub.co.uk/articles/turn-down-the-boiler-flow-temperature) are correct; [Insulate](https://www.cse.org.uk/advice/advice-and-support/low-carbon-retrofitting), double glaze (and [ventilate](https://www.cse.org.uk/advice/advice-and-support/ventilation)); Choose [energy efficient appliances](https://www.which.co.uk/reviews/shopping-sustainably/article/choosing-a-which-eco-buy-aBYaY3w58dDW) and vehicles; Reduce private transport use	| As left but applied to own operations and processes	|As left but applied to own operations and processes|
+|Switch to low emissions options|[Switch](https://www.which.co.uk/news/article/how-green-is-your-energy-tariff-aSmQB4h2x61x) electricity supply to a renewable-only tariff; Replace a gas/oil boiler with a [heat pump](https://energysavingtrust.org.uk/energy-at-home/heating-your-home/); Consider whether flying is essential compared to lower emissions travel options (or Zoom etc!) |As left but applied to own operations and processes; Transition vehicle fleets to electric or low emissions |As left but applied to own operations and processes|
+|Reduce ‘supply chain’ emissions| Consider the emissions footprint of the [food](https://www.which.co.uk/news/article/cop26-how-to-eat-an-eco-friendly-winter-diet-a21Wu7Z98NAp) and other [things](https://www.which.co.uk/reviews/shopping-sustainably/article/guides) we buy; Avoid [retailers](https://www.which.co.uk/reviews/shopping-sustainably/article/what-are-supermarkets-doing-about-plastic-ahzAC2s22tXv) who have a poor emissions record |As left but applied to own operations and processes; Transition vehicle fleets to electric or low emissions |As left but applied to own operations and processes|
+|Capture/offset| If we can: plant trees; leave grass unmown; Use [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited offsetting schemes | Manage any green spaces, wetlands and woodland to maximise carbon [permanent](https://www.offsetguide.org/high-quality-offsets/permanence/) capture; Use [high quality](https://www.offsetguide.org/high-quality-offsets/) accredited offsetting schemes | As left but applied to own operations and processes|
+
 ## What could the Town Council do?
 
+The Council can also set policies that can make it easier for the community to take the actions decribed above. This could include:
  * [Review the Neighbourhood Plan](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) to
    * ensure that any new or re-developments in the parish: 
      * adopt the highest possible energy efficiency standards so that they do not add to our emissions;
