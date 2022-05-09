@@ -24,8 +24,8 @@ Local business and other organisations can…
 
 ## What could the Town Council do?
 
- * Ensure the Neighbourhood Plan review insists that new buildings and developments ‘make space for nature’ by designing for native plant and wildlife habitats.
- * Ensure the Neighbourhood Plan review appropriately allocates land to Green Space, native tree planting or even natural re-wilding.
+ * Ensure the [Neighbourhood Plan review](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) insists that new buildings and developments ‘make space for nature’ by designing for native plant and wildlife habitats.
+ * Ensure the [Neighbourhood Plan review](https://www.framlingham.com/neighbourhood-plan-sub-committee.html) appropriately allocates land to Green Space, native tree planting or even natural re-wilding.
  * Work with residents and landowners to create linked green wildlife corridors through and around the town.
  * Ensure that FTC and ESC green space management boosts local wildlife of all kinds and encouraging local businesses, organisations and home-owners to do the same.
  * Work with Suffolk Wildlife Trust to further enhance the biodiversity, amenity and carbon capture potential of the [Mere](https://www.suffolkwildlifetrust.org/framlinghammere).
