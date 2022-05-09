@@ -12,6 +12,6 @@ The Working Group has developed four themes which can be used to structure the C
 |<img src = "https://github.com/SusFram/website/raw/main/images/1_emissions-pexels-photo-459728.jpeg" width = "200"  height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/2_biodiversity_framCastle.jpg" width = "200" height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/3_waste-pexels-photo-802221.jpeg" width = "200" height = "150">|<img src = "https://github.com/SusFram/website/raw/main/images/4_resilience.jpg" width = "200" height = "150">|
 |----|----|----|----|
 |**Emissions reduction**|**Biodiversity enhancement**|**'Least trace living'**|**Resilience**|
-|Reducing our greenhouse gas emissions|Making space for nature to sustain life|Reducing waste and increasing re-use|Climate change adaption|
+|[Reducing our greenhouse gas emissions](Sustainable-Framlingham:-Emissions-Reduction)|Making space for nature to sustain life|Reducing waste and increasing re-use|Climate change adaption|
 
 If you are interested to find out more, or would like to join this group, please contact: dtc@framlingham.com
