@@ -18,7 +18,7 @@ This suggests the Council needs to adjust the Strategic Plan’s prioritiy to an
 To do that we need to understand our overall parish emissions and develop the action plan that can support all relevant members of the community to enable us to achive this goal.
 
 ## But what does ‘net zero’ mean?
-While human activity is producing greenhouses gases, natural and some human processes are also capturing them. If production and capture exactly balance then we have ‘net zero’ emissions.
+While human activity is producing greenhouses gases, natural and some human processes are also capturing them. If production and capture exactly balance then we have [‘net zero’ emissions](https://energysavingtrust.org.uk/what-is-net-zero-and-how-can-we-get-there/).
 
 If we get very good at capturing carbon then in the future we may become ‘net negative’, removing carbon from the atmosphere and potentially [reversing](https://www.drawdown.org/) global warming.
 
