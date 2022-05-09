@@ -11,6 +11,7 @@ It is possible that heritage buildings such as the Castle will be damaged by cha
 
 ## What can we all do?
 Households can…
+
 Local business and other organisations can…
 
 ## What could the Town Council do?
